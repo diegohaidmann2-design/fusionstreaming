@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candidatura Recebida - Fusion Streaming</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #7c3aed, #5b21b6);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px 20px;
+        }
+
+        .message-box {
+            background-color: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .footer {
+            background-color: #1f2937;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .contact-info {
+            background-color: #fef7ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .contact-info h3 {
+            color: #7c3aed;
+            margin-top: 0;
+        }
+
+        .btn {
+            background-color: #25d366;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .highlight {
+            color: #7c3aed;
+            font-weight: bold;
+        }
+
+        .benefit-box {
+            background: #f0f9ff;
+            border: 1px solid #c7d2fe;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .content {
+                padding: 20px 15px;
+            }
+
+            .header {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💼 Fusion Streaming</h1>
+            <p>Seja um Parceiro de Sucesso</p>
+        </div>
+
+        <div class="content">
+            <h2>Olá, <span class="highlight">{{name}}</span>!</h2>
+
+            <div class="message-box">
+                <p><strong>🎉 Sua candidatura foi recebida com sucesso!</strong></p>
+                <p>Agradecemos pelo interesse em se tornar um revendedor da Fusion Streaming. Nossa equipe de parcerias
+                    já foi notificada e entrará em contato em breve para apresentar nossa proposta.</p>
+            </div>
+
+            <h3>📋 Dados da sua candidatura:</h3>
+            <div class="benefit-box">
+                <p><strong>📧 E-mail:</strong> {{email}}</p>
+                <p><strong>📱 WhatsApp:</strong> {{phone}}</p>
+                <p><strong>💼 Experiência:</strong> {{experience_level}}</p>
+                <p><strong>⏰ Enviado em:</strong> {{current_date}}</p>
+            </div>
+
+            <h3>🚀 O que acontece agora?</h3>
+            <ul>
+                <li>📞 <strong>Contato Especializado:</strong> Nossa equipe entrará em contato em até 24 horas</li>
+                <li>💼 <strong>Avaliação de Perfil:</strong> Analisaremos sua experiência e adequação</li>
+                <li>📚 <strong>Apresentação do Negócio:</strong> Conhecerá nossos produtos e processos</li>
+                <li>🤝 <strong>Proposta Comercial:</strong> Receberá nossa oferta de parceria</li>
+            </ul>
+
+            <div class="contact-info">
+                <h3>💬 Quer acelerar o processo?</h3>
+                <p><strong>WhatsApp:</strong> {{system_phone_display}}</p>
+                <p><strong>Horário:</strong> Segunda a Domingo, das 8h às 22h</p>
+                <a href="{{system_whatsapp_link}}" class="btn">
+                    💼 Falar com Recrutador
+                </a>
+            </div>
+
+            <h3>💰 Por que ser um revendedor Fusion?</h3>
+            <ul>
+                <li>✅ <strong>Comissões atrativas</strong> - Ganhos acima da média</li>
+                <li>✅ <strong>Produto premium</strong> - Fácil de vender</li>
+                <li>✅ <strong>Suporte completo</strong> - Treinamento e acompanhamento</li>
+                <li>✅ <strong>Material de vendas</strong> - Tudo pronto para você</li>
+                <li>✅ <strong>Flexibilidade total</strong> - Trabalhe no seu ritmo</li>
+                <li>✅ <strong>Mercado em crescimento</strong> - Setor em expansão</li>
+            </ul>
+
+            <div class="benefit-box">
+                <h3>🎯 Próximos Passos:</h3>
+                <p>1. <strong>Aguarde nosso contato</strong> em até 24 horas</p>
+                <p>2. <strong>Participe da entrevista</strong> via WhatsApp</p>
+                <p>3. <strong>Conheça nossos produtos</strong> e condições</p>
+                <p>4. <strong>Inicie sua jornada</strong> como revendedor</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Fusion Streaming - Sua oportunidade de sucesso!</strong></p>
+            <p>Este e-mail confirma o recebimento da sua candidatura a revendedor.</p>
+            <p style="color: #9ca3af; font-size: 12px; margin-top: 10px;">
+                www.fusionstreaming.com.br | Streaming de Qualidade Premium
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

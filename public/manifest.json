@@ -1,0 +1,29 @@
+{
+  "name": "Fusion Streaming - Sua Plataforma de Streaming Premium",
+  "short_name": "Fusion Streaming",
+  "description": "Filmes, séries, esportes e canais ao vivo em qualidade máxima. Sua experiência de streaming nunca mais será a mesma.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#DC2626",
+  "orientation": "portrait-primary",
+  "categories": ["entertainment", "video"],
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "32x32",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "16x16",
+      "type": "image/svg+xml"
+    }
+  ]
+}

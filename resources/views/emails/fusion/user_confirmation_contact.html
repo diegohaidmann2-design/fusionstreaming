@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmação de Recebimento - Fusion Streaming</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #dc2626, #b91c1c);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px 20px;
+        }
+
+        .message-box {
+            background-color: #f8fafc;
+            border-left: 4px solid #dc2626;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .footer {
+            background-color: #1f2937;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .contact-info {
+            background-color: #ecfdf5;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .contact-info h3 {
+            color: #059669;
+            margin-top: 0;
+        }
+
+        .btn {
+            background-color: #dc2626;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .highlight {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .content {
+                padding: 20px 15px;
+            }
+
+            .header {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎬 Fusion Streaming</h1>
+            <p>Streaming Premium de Alta Qualidade</p>
+        </div>
+
+        <div class="content">
+            <h2>Olá, <span class="highlight">{{name}}</span>!</h2>
+
+            <div class="message-box">
+                <p><strong>✅ Sua mensagem foi recebida com sucesso!</strong></p>
+                <p>Agradecemos pelo seu interesse nos nossos serviços de streaming premium. Nossa equipe entrará em
+                    contato em breve para apresentar as melhores opções de entretenimento para você.</p>
+            </div>
+
+            <h3>🚀 O que acontece agora?</h3>
+            <ul>
+                <li>📞 <strong>Contato Rápido:</strong> Em até 24 horas, nossa equipe entrará em contato</li>
+                <li>💡 <strong>Consultoria Gratuita:</strong> Vamos apresentar o melhor plano para você</li>
+                <li>⚡ <strong>Ativação Imediata:</strong> Acesso liberado em poucos minutos</li>
+                <li>📺 <strong>Entretenimento Garantido:</strong> Milhares de filmes, séries e canais</li>
+            </ul>
+
+            <div class="contact-info">
+                <h3>📱 Precisa de atendimento imediato?</h3>
+                <p><strong>WhatsApp:</strong> {{system_phone_display}}</p>
+                <p><strong>Horário:</strong> Segunda a Domingo, das 8h às 22h</p>
+                <a href="{{system_whatsapp_link}}" class="btn">Falar no WhatsApp</a>
+            </div>
+
+            <h3>🌟 Por que escolher a Fusion Streaming?</h3>
+            <ul>
+                <li>✅ <strong>Qualidade 4K</strong> e Full HD garantida</li>
+                <li>✅ <strong>Sem travamentos</strong> - servidores premium</li>
+                <li>✅ <strong>Milhares de conteúdos</strong> sempre atualizados</li>
+                <li>✅ <strong>Suporte técnico</strong> especializado</li>
+                <li>✅ <strong>Ativação imediata</strong> após confirmação</li>
+                <li>✅ <strong>Compatível</strong> com todas as TVs e dispositivos</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p><strong>Fusion Streaming - Sua experiência premium começa aqui!</strong></p>
+            <p>Este e-mail é uma confirmação automática do recebimento da sua mensagem.</p>
+            <p style="color: #9ca3af; font-size: 12px; margin-top: 10px;">
+                www.fusionstreaming.com.br | Streaming de Qualidade Premium
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

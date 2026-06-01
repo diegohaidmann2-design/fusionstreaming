@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Lead - Chat Quiz Fusion Streaming</title>
+    <style>
+        body { font-family: Arial, sans-serif; color: #333; }
+        .header { background: linear-gradient(135deg, #dc2626, #b91c1c); color: white; padding: 20px; text-align: center; }
+        .priority { color: white; padding: 8px 16px; border-radius: 4px; display: inline-block; margin: 10px 0; }
+        .priority-high { background: #dc2626; }
+        .priority-medium { background: #d97706; }
+        .priority-low { background: #059669; }
+        .content { padding: 20px; }
+        .data-table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        .data-table th, .data-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        .data-table th { background-color: #f8f9fa; font-weight: bold; }
+        .footer { background: #f8f9fa; padding: 15px; text-align: center; color: #666; margin-top: 20px; }
+        .whatsapp-btn { background: #25d366; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 10px 5px; }
+    </style>
+</head>
+<body>
+    <div class='header'>
+        <h1>🚨 Novo Lead - Chat Quiz</h1>
+        <div class='priority priority-{{priority}}'>{{priority_text}}</div>
+    </div>
+    
+    <div class='content'>
+        <p><strong>Um novo lead foi capturado através do chat quiz do site!</strong></p>
+        
+        <table class='data-table'>
+            <tr><th>👤 Nome</th><td>{{nome}}</td></tr>
+            <tr><th>📱 WhatsApp</th><td>{{telefone}}</td></tr>
+            <tr><th>🏙️ Cidade</th><td>{{cidade}}</td></tr>
+            <tr><th>🎯 Interesse</th><td>{{mensagem}}</td></tr>
+            <tr><th>📺 Histórico Sky</th><td>{{historico_sky}}</td></tr>
+            <tr><th>📱 Dispositivo</th><td>{{device}}</td></tr>
+            <tr><th>⏰ Data/Hora</th><td>{{current_date}}</td></tr>
+        </table>
+        
+        <p><strong>⚡ Ação Recomendada:</strong></p>
+        <ul>
+            <li>Entre em contato via WhatsApp: <strong>{{telefone}}</strong></li>
+            <li>Responda dentro de 24 horas para maximizar conversão</li>
+            <li>Personalize a abordagem baseada no interesse demonstrado</li>
+        </ul>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <a href="https://wa.me/55{{clean_phone}}?text=Olá {{nome}}! Vi que você demonstrou interesse nos nossos serviços da Fusion Streaming. Como posso te ajudar?" class="whatsapp-btn">
+                📱 Contatar via WhatsApp
+            </a>
+        </div>
+    </div>
+    
+    <div class='footer'>
+        <p>Sistema de Notificações Automáticas - Fusion Streaming<br>
+        <small>Este e-mail foi gerado automaticamente pelo chat quiz do site</small></p>
+    </div>
+</body>
+</html>

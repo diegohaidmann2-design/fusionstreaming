@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Candidato a Revendedor - Fusion Streaming</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f4f4; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #7c3aed, #5b21b6); color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; }
+        .info-box { background-color: #f0f9ff; border: 1px solid #bae6fd; padding: 15px; margin: 15px 0; border-radius: 8px; }
+        .experience-box { background-color: #f0fdf4; border: 1px solid #bbf7d0; padding: 15px; margin: 15px 0; border-radius: 8px; }
+        .footer { background-color: #1f2937; color: white; padding: 15px; text-align: center; font-size: 14px; }
+        .highlight { color: #7c3aed; font-weight: bold; }
+        .label { font-weight: bold; color: #374151; }
+        .urgent { background-color: #fef3c7; border-color: #fde68a; color: #92400e; }
+        .whatsapp-btn { background: #25d366; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 10px 0; }
+        .experience-high { background-color: #dcfce7; border-color: #22c55e; }
+        .experience-medium { background-color: #fef3c7; border-color: #f59e0b; }
+        .experience-low { background-color: #f0f9ff; border-color: #3b82f6; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💼 Novo Candidato a Revendedor</h1>
+            <p>Sistema de Recrutamento - Fusion Streaming</p>
+        </div>
+        
+        <div class="content">
+            <div class="info-box urgent">
+                <h3>⚡ Candidatura Recebida</h3>
+                <p>Um novo candidato se interessou em se tornar revendedor da Fusion Streaming. Analise o perfil e entre em contato para avaliar a parceria.</p>
+            </div>
+            
+            <h3>👤 Dados do Candidato:</h3>
+            
+            <div class="info-box">
+                <p><span class="label">📛 Nome:</span> <span class="highlight">{{name}}</span></p>
+                <p><span class="label">📧 E-mail:</span> <span class="highlight">{{email}}</span></p>
+                <p><span class="label">📱 WhatsApp:</span> <span class="highlight">{{phone}}</span></p>
+                <p><span class="label">⏰ Data/Hora:</span> {{current_date}}</p>
+            </div>
+            
+            <h3>📊 Nível de Experiência:</h3>
+            <div class="experience-box experience-{{experience_class}}">
+                <p><strong>{{experience_level}}</strong></p>
+                <p><em>{{experience_description}}</em></p>
+            </div>
+            
+            <div class="info-box">
+                <h3>🎯 Próximos Passos Recomendados:</h3>
+                <ul>
+                    <li>📞 <strong>Primeira Abordagem:</strong> Contato via WhatsApp em até 24h</li>
+                    <li>💼 <strong>Avaliação de Perfil:</strong> Verificar adequação ao negócio</li>
+                    <li>📚 <strong>Treinamento:</strong> Apresentar materiais e processos</li>
+                    <li>🤝 <strong>Proposta Comercial:</strong> Definir condições de parceria</li>
+                </ul>
+                
+                <div style="text-align: center; margin: 20px 0;">
+                    <a href="https://wa.me/55{{clean_phone}}?text=Olá {{name}}! Vi que você tem interesse em se tornar revendedor da Fusion Streaming. Vamos conversar sobre essa oportunidade?" class="whatsapp-btn">
+                        📱 Contatar Candidato
+                    </a>
+                    <a href="mailto:{{email}}" class="whatsapp-btn" style="background: #dc2626;">
+                        📧 Enviar E-mail
+                    </a>
+                </div>
+            </div>
+            
+            <div class="info-box">
+                <h3>💡 Dicas para Primeira Abordagem:</h3>
+                <ul>
+                    <li><strong>Se Iniciante:</strong> Foque no potencial de crescimento e treinamento completo</li>
+                    <li><strong>Se Experiente:</strong> Destaque nossos diferenciais e condições especiais</li>
+                    <li><strong>Sempre mencione:</strong> Suporte contínuo, material de vendas e comissões atrativas</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Sistema de Recrutamento - Fusion Streaming</strong></p>
+            <p>E-mail gerado automaticamente pelo formulário de candidatura a revendedor</p>
+            <p style="color: #9ca3af; font-size: 12px; margin-top: 10px;">
+                www.fusionstreaming.com.br | Streaming de Qualidade Premium
+            </p>
+        </div>
+    </div>
+</body>
+</html>

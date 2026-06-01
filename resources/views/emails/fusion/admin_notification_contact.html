@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Mensagem do Site - Fusion Streaming</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f4f4; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #1f2937, #374151); color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; }
+        .info-box { background-color: #eff6ff; border: 1px solid #dbeafe; padding: 15px; margin: 15px 0; border-radius: 8px; }
+        .message-box { background-color: #f8fafc; border: 1px solid #e2e8f0; padding: 20px; margin: 15px 0; border-radius: 8px; }
+        .footer { background-color: #1f2937; color: white; padding: 15px; text-align: center; font-size: 14px; }
+        .highlight { color: #dc2626; font-weight: bold; }
+        .label { font-weight: bold; color: #374151; }
+        .urgent { background-color: #fef2f2; border-color: #fecaca; color: #991b1b; }
+        .whatsapp-btn { background: #25d366; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; display: inline-block; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚨 Nova Mensagem do Site</h1>
+            <p>Sistema de Contato - Fusion Streaming</p>
+        </div>
+        
+        <div class="content">
+            <div class="info-box urgent">
+                <h3>⚡ Ação Necessária</h3>
+                <p>Um visitante enviou uma mensagem através do formulário de contato do site. Entre em contato o quanto antes para não perder este lead!</p>
+            </div>
+            
+            <h3>📋 Dados do Contato:</h3>
+            
+            <div class="info-box">
+                <p><span class="label">👤 Nome:</span> <span class="highlight">{{name}}</span></p>
+                <p><span class="label">📧 E-mail:</span> <span class="highlight">{{email}}</span></p>
+                <p><span class="label">📍 Cidade:</span> <span class="highlight">{{city}}</span></p>
+                <p><span class="label">🎯 Interesse:</span> <span class="highlight">{{interest}}</span></p>
+                <p><span class="label">⏰ Data/Hora:</span> {{current_date}}</p>
+            </div>
+            
+            <h3>💬 Mensagem Enviada:</h3>
+            <div class="message-box">
+                <p>{{message}}</p>
+            </div>
+            
+            <div class="info-box">
+                <h3>🚀 Próximos Passos Recomendados:</h3>
+                <ul>
+                    <li>📞 <strong>Resposta Rápida:</strong> Entre em contato em até 24 horas</li>
+                    <li>💼 <strong>Personalização:</strong> Use o interesse específico mencionado</li>
+                    <li>🎯 <strong>Conversão:</strong> Apresente soluções adequadas ao perfil</li>
+                </ul>
+                <a href="mailto:{{email}}" class="whatsapp-btn">📧 Responder por E-mail</a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Sistema de Notificações - Fusion Streaming</strong></p>
+            <p>E-mail gerado automaticamente pelo formulário de contato do site</p>
+            <p style="color: #9ca3af; font-size: 12px; margin-top: 10px;">
+                www.fusionstreaming.com.br | Streaming de Qualidade Premium
+            </p>
+        </div>
+    </div>
+</body>
+</html>
